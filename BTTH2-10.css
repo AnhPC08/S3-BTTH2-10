@@ -1,0 +1,405 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+.BTTH {
+  width: 100%;
+  min-height: 300px;
+  margin: 130px 50px;
+}
+
+.BTTH > h2 {
+  margin: 30px 0;
+}
+
+/* Bài tập 2 */
+
+.author-card {
+  border: 1px solid #e0e0e0;
+  padding: 2rem;
+  max-width: 400px;
+}
+.author-name {
+  font-size: 2rem;
+  font-weight: 900;
+  margin: 0 0 0.5rem 0;
+  color: #333;
+}
+.author-job {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #666;
+  margin: 1rem 0;
+}
+.author-description {
+  line-height: 1.5;
+}
+
+/* Bài tập 3 */
+.banner-section {
+  width: 100%;
+  height: 100vh;
+
+  /* background-image: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat; */
+  background: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80")
+    center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.banner-content {
+  color: #fff;
+}
+.banner-title {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+.banner-desciption {
+  font-size: 1.2rem;
+}
+
+/* Bài tập 4 */
+.roadmap-container {
+  max-width: 530px;
+  padding: 30px;
+  border: 1px solid #e0e0e0;
+  border-radius: 20px;
+  line-height: 1.6;
+}
+.roadmap-title + .roadmap-intro {
+  font-style: italic;
+  letter-spacing: 1.5px;
+  color: #666;
+}
+
+.course-list .course-list-item a {
+  color: #007bff;
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+.course-list-item + .course-list-item > a {
+  color: #d32f2f;
+  font-weight: bold;
+  list-style-type: square;
+  margin-bottom: 10px;
+  text-decoration: none;
+}
+
+.sub-list {
+  margin-top: 5px;
+}
+
+.sub-list-item {
+  font-weight: normal;
+  list-style-type: disc;
+  margin-left: 25px;
+  text-decoration: none;
+}
+
+.course-list-item a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Bài tập 5 */
+.product-card {
+  width: 250px;
+  border: 1px solid #e0e0e0;
+  border-radius: 20px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.product-img {
+  width: 100%;
+  height: auto;
+}
+.product-info {
+  line-height: 30px;
+}
+.product-name {
+  font-size: 1rem;
+  font-weight: 600;
+}
+.product-price {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #d32f2f;
+}
+.btn-buy {
+  padding: 8px 16px;
+  font-weight: 600;
+  color: #fff;
+  background-color: rgb(46, 204, 113);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 5px 0;
+}
+
+.btn-buy:hover {
+  background-color: rgba(46, 204, 113, 0.5);
+}
+
+/* Bài tập 6 */
+.promo-container {
+  width: 700px;
+  background: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80")
+    no-repeat top left;
+  padding: 40px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+}
+.promo-card {
+  line-height: 1.6;
+}
+.promo-title {
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 2rem;
+  color: #db4b03;
+  padding-bottom: 10px;
+}
+.promo-description {
+  text-align: justify;
+  color: #5d5b5b;
+}
+
+/* Bài tập 7 */
+.faq-container {
+  max-width: 800px;
+  padding: 0 30px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+  margin: 0 auto;
+}
+.faq-title {
+  text-align: center;
+  margin: 30px 0;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 15px;
+}
+.faq-item {
+  border: 1px solid #e0e0e0;
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 20px;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.faq-question {
+  margin: 10px 0;
+}
+.faq-answer {
+  color: hsl(0, 0%, 70%);
+}
+
+.faq-question:active {
+  color: #0d47a1;
+}
+
+.faq-question:active ~ .faq-answer {
+  color: hsl(20, 100%, 50%);
+  font-weight: 500;
+}
+
+/* Bài tập 8 */
+.quote-container {
+  max-width: 700px;
+  padding: 40px 60px;
+  border-left: 5px solid #007bff;
+  background-color: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+}
+.quote-text {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #444;
+  font-style: italic;
+}
+
+.quote-text::first-letter {
+  font-size: 3.5rem; /* To gấp đôi hoặc gấp ba */
+  font-weight: bold;
+  color: #007bff;
+  float: left;
+  margin-right: 10px;
+  line-height: 1;
+  font-family: serif; /* Kiểu chữ có chân cho sang trọng */
+}
+
+.quote-author {
+  text-align: right;
+  font-weight: 600;
+  color: #6a6a6a;
+}
+
+/* Bài tập 9 */
+.pricing-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 50px;
+  background-color: #f8f9fa;
+}
+
+.pricing-card {
+  background-color: #fff;
+  width: 300px;
+  padding: 40px 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.pricing-card:nth-child(2) {
+  background-color: #e3f2fd;
+  border: 2px solid #007bff;
+  transform: scale(1.05);
+}
+
+.plan-name {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 1rem;
+  transition: font-weight 0.2s;
+}
+
+.plan-price {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #2c3e50;
+  margin-bottom: 2rem;
+}
+
+.plan-price span {
+  font-size: 0.9rem;
+  color: #777;
+  font-weight: normal;
+}
+
+.plan-features {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 2rem;
+  border-top: 1px solid #eee;
+}
+
+.plan-features li {
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+  color: #666;
+}
+
+.plan-btn {
+  padding: 12px 25px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.pricing-card:hover {
+  border-color: #007bff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.pricing-card:hover .plan-name {
+  font-weight: 900;
+  color: #007bff;
+}
+
+.pricing-card:nth-child(2):hover {
+  background-color: #bbdefb;
+}
+
+/* Bài tập 10 */
+.portfolio-hero {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background:
+    linear-gradient(rgba(44, 62, 80, 0.85), rgba(44, 62, 80, 0.85)),
+    url("https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1350&q=80")
+      center / cover no-repeat;
+
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+}
+
+.portfolio-name {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.portfolio-name::after {
+  content: "";
+  position: absolute;
+  bottom: -7px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 180px;
+  height: 4px;
+  background-color: #1abc9c;
+}
+
+.portfolio-job {
+  font-size: 24px;
+  font-weight: 300;
+  margin: 20px 0;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.portfolio-desc {
+  font-size: 16px;
+  max-width: 600px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+}
+
+.portfolio-slogan {
+  letter-spacing: 6px;
+  font-weight: 600;
+  color: #1abc9c;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+}
+
+.cv-btn {
+  display: inline-block;
+  padding: 12px 35px;
+  border: 2px solid #1abc9c;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: all 0.4s ease;
+}
+
+.cv-btn:hover {
+  background-color: #1abc9c;
+  color: #2c3e50;
+  box-shadow: 0 0 20px rgba(26, 188, 156, 0.4);
+}
